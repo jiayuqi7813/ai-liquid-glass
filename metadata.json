@@ -1,0 +1,5 @@
+{
+  "name": "Liquid Glass Effect",
+  "description": "A high-fidelity recreation of a liquid glass refraction shader using React Three Fiber. Features interactive controls for refractive index, thickness, and geometry.",
+  "requestFramePermissions": []
+}
